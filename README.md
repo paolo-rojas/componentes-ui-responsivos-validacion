@@ -22,17 +22,31 @@ La refactorización organizó la lógica y los estilos en componentes modulares 
 * **Node.js** y **npm** instalados en el equipo.
 * **Git** configurado para clonar y gestionar el repositorio.
 
-### Instalación
-1. Clonar el repositorio y entrar al directorio del proyecto:
-   ```bash
-   git clone [https://github.com/paolo-rojas/componentes-ui-responsivos-validacion.git](https://github.com/paolo-rojas/componentes-ui-responsivos-validacion.git)
-   cd componentes-ui-responsivos-validacion
+## Instalación
 
-2. Verificación de compilación 
+### 1. Clonar el repositorio
 
-  npx tsc --noEmit
+Clona el repositorio y accede al directorio del proyecto:
+
+```bash
+git clone https://github.com/paolo-rojas/componentes-ui-responsivos-validacion.git
+
+cd componentes-ui-responsivos-validacion
+```
+
+### 2. Verificación de compilación
+
+Ejecuta los siguientes comandos para verificar los tipos de TypeScript y comprobar que el proyecto compile correctamente:
+
+```bash
+npx tsc --noEmit
 npx vite build
+```
 
-3. Ejecución en desarrollo
-   Iniciar el servidor de desarrollo de Vite:
-   npx vite
+### 3. Ejecución en desarrollo
+
+Inicia el servidor de desarrollo de Vite con el siguiente comando:
+```bash
+npx vite
+```
+
