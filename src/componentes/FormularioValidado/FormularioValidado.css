@@ -1,0 +1,95 @@
+.formulario-validado {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.formulario-validado__titulo {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.formulario-validado__ayuda {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #475569;
+}
+
+.formulario-validado__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.formulario-validado__etiqueta {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.formulario-validado__input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+.formulario-validado__input--error {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.formulario-validado__error {
+  font-size: 0.8rem;
+  color: #b91c1c;
+  font-weight: 500;
+}
+
+.formulario-validado__alerta-error {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  font-size: 0.85rem;
+}
+
+.formulario-validado__alerta-exito {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  font-size: 0.85rem;
+}
+
+.formulario-validado__boton {
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.formulario-validado__boton:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}

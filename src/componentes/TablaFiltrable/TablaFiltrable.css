@@ -1,0 +1,99 @@
+.tabla-filtrable {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.tabla-filtrable__controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.tabla-filtrable__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+.tabla-filtrable__campo--corto {
+  flex: 0 1 160px;
+}
+
+.tabla-filtrable__etiqueta {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.tabla-filtrable__input,
+.tabla-filtrable__select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+.tabla-filtrable__boton-limpiar {
+  padding: 9px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tabla-filtrable__scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.tabla-filtrable__tabla {
+  width: 100%;
+  min-width: 500px;
+  border-collapse: collapse;
+}
+
+.tabla-filtrable__tabla th,
+.tabla-filtrable__tabla td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+  color: #1e293b;
+}
+
+.tabla-filtrable__tabla th {
+  background-color: #f8fafc;
+  color: #475569;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.tabla-filtrable__destacado {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.tabla-filtrable__vacio {
+  text-align: center;
+  padding: 24px 16px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  color: #475569;
+}
