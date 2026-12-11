@@ -31,7 +31,7 @@ La refactorización organizó la lógica y los estilos en componentes modulares 
 2. Verificación de compilación 
 
   npx tsc --noEmit
-  npx vite build
+npx vite build
 
 3. Ejecución en desarrollo
    Iniciar el servidor de desarrollo de Vite:
